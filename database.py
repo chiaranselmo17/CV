@@ -128,6 +128,17 @@ if conferences:
         "more":     ""
         })
 
+    talks['conferences']['data'].append({
+        "title":    "Population inference of eccentric binary black holes using asymptotic constants of motion",
+        "what":     "RESCEU-NBIA workshop on gravitational-wave sources",
+        "where":    "Tokyo, Japan",
+        "when":     "Nov 2026",
+        "invited":  False,
+        "more":     ""
+        })
+    
+
+
 
 if seminars:
     talks['seminars'] = {}
